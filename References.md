@@ -1,0 +1,61 @@
+
+<ol>
+
+<li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Dorr_SciDAC_10.pdf">
+    Numerical Simulation of Phase Space Advection in Gyrokinetic Models of Fusion Plasmas </a>
+    M. R. Dorr, R. H. Cohen, P. Colella, M. A. Dorf, J. A. F. Hittinger, and D. F. Martin, in Proceedings of the SciDAC 2010 Conference, Tennessee, 2010
+
+<li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Colella_JCP_11.pdf">
+     High-order, finite-volume methods in mapped coordinates </a>
+     P. Colella, M. R. Dorr, J. A. F. Hittinger, and D. F. Martin, J. Comput.Phys. 230, 2952 (2011).
+
+<li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Dorf_CPP_12.pdf">
+     Progress with the COGENT Edge Kinetic Code: Collision Operator Options </a>
+     M. A. Dorf, R. H. Cohen, J. Compton, M. Dorr, J. Compton, T. Rognlien, J. Angus, S. Krasheninnikov, 
+     P. Colella, D. Martin, and P. McCorquodale, Contrib. Plasma Phys. 52, 518 (2012).
+
+<li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Dorf_NF_13.pdf">
+     Numerical modelling of geodesic acoustic mode relaxation in a tokamak edge </a>
+     M. A. Dorf, R. H. Cohen, M. Dorr, T. Rognlien, J. Hittinger, J. Compton, P.
+     Colella, D. Martin, and P. McCorquodale, Nucl. Fusion 53, 063015 (2013).
+
+<li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Dorf_PoP_13.pdf">
+     Simulation of neoclassical transport with the continuum gyrokinetic code COGENT </a>
+     M. A. Dorf, R. H. Cohen, M. Dorr, T. Rognlien, J. Hittinger, J. Compton, P.
+     Colella, D. Martin, and P. McCorquodale, Phys. Plasmas 20, 012513 (2013).
+
+<li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Dorf_CPP_14.pdf">
+     Progress with the COGENT Edge Kinetic Code: Implementing the Fokker-Planck Collision Operator </a>
+     M. A. Dorf, R. H. Cohen, M. Dorr, J. Hittinger, and T. D. Rognlien, Contrib. Plasma Phys. 54, 517 (2014).
+
+<li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/McCorquodale_JCP_15.pdf">
+     High-order finite-volume methods for hyperbolic conservation laws on mapped multiblock grids </a>
+     P. McCorquodale, M. R. Dorr, J. A. F. Hittinger, and P. Colella, J. Comput. Phys. 288, 181 (2015).
+
+<li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Dorf_PoP_16.pdf">
+     Continuum kinetic modeling of the tokamak plasma edge </a>
+     M. A. Dorf, M. R. Dorr, J. A. Hittinger, R. H. Cohen, and T. D. Rognlien, Phys. Plasmas 23, 056102 (2016).
+
+<li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Dorf_CPP_17.pdf">
+     Continuum kinetic modeling of cross-separatrix plasma transport in a tokamak edge including self-consistent electric fields </a>
+     M. Dorf and  M. Dorr, submitted to Contrib. Plasma Phys. (2017).
+
+<li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Dorf_JCP_17.pdf">
+     Conservative high-order finite-volume modeling of drift waves </a>
+     M. Dorf,  M. Dorr, J. Hittinger, W. Lee, and D. Ghosh, submitted to J. Comput. Phys. (2017).
+
+<li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Dorr_JCP_17.pdf">
+     High-order Discretization of a Gyrokinetic Vlasov Model in Edge Plasma Geometry </a>
+     M. R. Dorr, P. Colella, M. A. Dorf, D. Ghosh, J. A. F. Hittinger, and P. O. Schwartz, submitted to J. Comput. Phys. (2017)
+
+<li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Ghosh_17.pdf">
+     Kinetic Simulation of Collisional Magnetized Plasmas with Semi-Implicit Time Integration </a>
+     D. Ghosh, M. A. Dorf, M. R. Dorr, J. Hittinger, submitted (2017)
+
+<li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Ghosh_AIAA_17.pdf">
+     Implicit-Explicit Time Integration for the Vlasov-Fokker-Planck Equations </a>
+     D. Ghosh, M. Dorf, J. Hittinger, M. Dorr, 
+     AIAA Paper 2017-4016, 48th AIAA Plasmadynamics and Lasers Conference, June 5-9, 2017, Denver, CO, doi:10.2514/6.2017-4016
+
+</ol>
+
