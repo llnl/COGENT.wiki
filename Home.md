@@ -4,3 +4,4 @@ COGENT is a high-order full-F continuum gyrokinetic code for magnetized plasma s
 
 The COGENT software distribution consists of source code (in C++ and Fortran) and a collection of test problems to verify its proper installation.  In addition to utilities normally found on Unix-based platforms (e.g., GNU Make), COGENT requires the Chombo, hypre, and HDF5 packages.
 [Test_file](files/test.txt)
+[Creating_new_file](files/new_file.txt)
