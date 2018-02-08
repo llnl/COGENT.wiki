@@ -1,5 +1,4 @@
 1. To check out COGENT:
- 
    svn co https://anag-repo.lbl.gov/svn/COGENT/trunk/ COGENT
 
 2. To check out Chombo: 
