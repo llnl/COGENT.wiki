@@ -44,7 +44,7 @@
      Conservative high-order finite-volume modeling of drift waves </a>
      M. Dorf,  M. Dorr, J. Hittinger, W. Lee, and D. Ghosh, submitted to J. Comput. Phys. (2017).
 
-<li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Dorr_JCP_17.pdf">
+<li> <a href=/files/Dorr_JCP_17.pdf>
      High-order Discretization of a Gyrokinetic Vlasov Model in Edge Plasma Geometry </a>
      M. R. Dorr, P. Colella, M. A. Dorf, D. Ghosh, J. A. F. Hittinger, and P. O. Schwartz, submitted to J. Comput. Phys. (2017)
 
