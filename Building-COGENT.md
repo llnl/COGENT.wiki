@@ -49,10 +49,10 @@ module load hdf5-parallel <br />
 module load hdf5-serial <br />
 
 <li>Build hypre (see COGENT/hypre-2.9.0/INSTALL for details). <br />
-cd to COGENT/hypre-2.9.0b <br />
-run make distclean (if need to clean previous build data)   <br />
-run ./configure <br />
-run make install <br />
+cd COGENT/hypre-2.9.0b/src <br />
+make distclean (if need to clean previous build data)   <br />
+./configure <br />
+make install <br />
 
 <li>After building hypre, make sure that HYPRE_LOC variable in COGENT/exec/GNUmakefile.multidim points to the hypre installation directory. <br />
 If you run hypre configure script without the prefix flag option (as in the instructions above), you should set HYPRE_LOC = ../hypre-2.9.0b/src/hypre
