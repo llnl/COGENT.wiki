@@ -57,13 +57,13 @@ OR, for parallel build (since quartz has 36 cores per node)
 make -j 36 install <br />
 
 <li>After building hypre, make sure that HYPRE_LOC variable in COGENT/exec/GNUmakefile.multidim points to the hypre installation directory. <br />
-If you run hypre configure script without the prefix flag option (as in the instructions above), you should set HYPRE_LOC = ../hypre-2.9.0b/src/hypre
+If you run hypre configure script without the prefix flag option (as in the instructions above), you should edit manually the file COGENT/exec/GNUmakefile.multidim and set HYPRE_LOC = ../hypre-2.9.0b/src/hypre
 
-<li>Rename <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/makefiles/Make.defs.quartz">Make.defs.quartz </a>
-into Make.defs.local and copy it into Chombo/lib/mk directory.
+<li>Save the linked here file <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/makefiles/Make.defs.quartz">Make.defs.quartz </a>
+as Make.defs.local and copy it into Chombo/lib/mk directory.
 
 <li>To build COGENT along with all necessary Chombo libraries, cd to COGENT/exec and run
-        make -j16 MPI=TRUE OPT=TRUE DEBUG=FALSE
+        make -j36 MPI=TRUE OPT=TRUE DEBUG=FALSE
 
 <li>To clean up COGENT build, cd COGENT/exec and run
         make realclean
