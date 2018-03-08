@@ -53,6 +53,8 @@ cd COGENT/hypre-2.9.0b/src <br />
 make distclean (if need to clean previous build data)   <br />
 ./configure <br />
 make install <br />
+OR, for parallel build (since quartz has 36 cores per node)
+make -j 36 install <br />
 
 <li>After building hypre, make sure that HYPRE_LOC variable in COGENT/exec/GNUmakefile.multidim points to the hypre installation directory. <br />
 If you run hypre configure script without the prefix flag option (as in the instructions above), you should set HYPRE_LOC = ../hypre-2.9.0b/src/hypre
