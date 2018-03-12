@@ -9,25 +9,26 @@ To build the code on NERSC:
                 setenv F77 ftn <br />
                 setenv CPP cpp <br />
 
+Note: for Bash, use 'export CC="cc"' etc.
+
 <li>Build hypre (see COGENT/hypre-2.9.0/INSTALL for details). <br />
-cd to COGENT/hypre-2.9.0b <br />
-run make distclean (if need to clean previous build data)   <br />
-run ./configure <br />
-run make install <br />
+cd COGENT/hypre-2.9.0b/src <br />
+make distclean (if need to clean previous build data)   <br />
+./configure <br />
+make install <br />
 
 <li>After building hypre, make sure that HYPRE_LOC variable in COGENT/exec/GNUmakefile.multidim points to the hypre installation directory. <br />
-If you run hypre configure script without the prefix flag option (as in the instructions above), you should set HYPRE_LOC = ../hypre-2.9.0b/src/hypre
+If you run hypre configure script without the prefix flag option (as in the instructions above), you should edit manually the file COGENT/exec/GNUmakefile.multidim and set HYPRE_LOC = ../hypre-2.9.0b/src/hypre
 
-<li>Rename <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/makefiles/Make.defs.nersc">Make.defs.nersc </a> 
-into Make.defs.local and copy it into Chombo/lib/mk directory.
+<li>Save the contents of the file linked here <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/makefiles/Make.defs.nersc">Make.defs.nersc </a> as Chombo/lib/mk/Make.defs.local
 
-<li>To build COGENT along with all necessary Chombo libraries, cd to COGENT/exec and run 
-        make -j16 MPI=TRUE OPT=TRUE DEBUG=FALSE 
+<li>To build COGENT along with all necessary Chombo libraries, cd to COGENT/exec and run (j<#> for the number of cores per node, Cori Haswell-32, Cori KNL-68, Edison-24) <br />
+        make -j32 MPI=TRUE OPT=TRUE DEBUG=FALSE 
 
-<li>To clean up COGENT build, cd COGENT/exec and run
+<li>To clean up COGENT build, cd COGENT/exec and run <br />
         make realclean
 
-<li>To clean up Chombo build, cd Chombo/lib and run
+<li>To clean up Chombo build, cd Chombo/lib and run <br />
         make realclean
 
 <li>If everything builds successfully, you should see cogent.Linux.64.CC.ftn.OPT.MPI.ex executable program in COGENT/exec directory. 
