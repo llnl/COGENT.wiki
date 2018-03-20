@@ -47,7 +47,6 @@ To build the code on quartz.llnl.gov:
 <li> Run the following to add the necessary environmental variables <br />
 module swap intel gcc <br />
 module load hdf5-parallel <br />
-module load hdf5-serial <br />
 
 <li>Build hypre (see COGENT/hypre-2.9.0/INSTALL for details). <br />
 cd COGENT/hypre-2.9.0b/src <br />
