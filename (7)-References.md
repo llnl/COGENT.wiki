@@ -36,10 +36,6 @@
      Continuum kinetic modeling of the tokamak plasma edge </a>
      M. A. Dorf, M. R. Dorr, J. A. Hittinger, R. H. Cohen, and T. D. Rognlien, Phys. Plasmas 23, 056102 (2016).
 
-<li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Dorf_CPP_17.pdf">
-     Continuum kinetic modeling of cross-separatrix plasma transport in a tokamak edge including self-consistent electric fields </a>
-     M. Dorf and  M. Dorr, submitted to Contrib. Plasma Phys. (2017).
-
 <li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Dorf_JCP_17.pdf">
      Conservative high-order finite-volume modeling of drift waves </a>
      M. Dorf,  M. Dorr, J. Hittinger, W. Lee, and D. Ghosh, submitted to J. Comput. Phys. (2017).
@@ -57,5 +53,12 @@
      D. Ghosh, M. Dorf, J. Hittinger, M. Dorr, 
      AIAA Paper 2017-4016, 48th AIAA Plasmadynamics and Lasers Conference, June 5-9, 2017, Denver, CO, doi:10.2514/6.2017-4016
 
+<li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Lee_CPP_18.pdf">
+     Verification of 5D continuum gyrokinetic code COGENT: Studies of kinetic drift wave instability </a>
+     W. Lee  M. A. Dorf  M. R. Dorr  R. H. Cohen  T. D. Rognlien  J. A. F. Hittinger  M. V. Umansky S. I. Krasheninnikov Contrib. Plasma Phys. available online (2018).
+
+<li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Dorf_CPP_18.pdf">
+     Continuum kinetic modeling of cross-separatrix plasma transport in a tokamak edge including self-consistent electric fields </a>
+     M. Dorf and  M. Dorr, Contrib. Plasma Phys. available online (2018).
 </ol>
 
