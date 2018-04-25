@@ -160,7 +160,7 @@ Used  <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/makefiles/
 <br />
 
 COGENT version (Revision): 1378 <br />
-In hypre-2.9.0b, used doconfig-Darwin-gfortran-mpich <br />
+In hypre-2.9.0b, used doconfig-Darwin-gfortran-opt <br />
 
 
 
