@@ -134,7 +134,8 @@ Some old instructions on how to build the code on Maverics
 More recent sucsesfull builds on Sierra (10.12.6): <br /> 
 <ol>
 Build 1.  <br /> 
-<br />Chombo revision 23220; COGENT revision 1315 <br />
+<br />
+Chombo revision 23220; COGENT revision 1315 <br />
 Fortran: gcc-4.9.2/gfortran <br />
 C++: Apple LLVM version 8.1.0 (clang-802.0.41) <br />
 MPI: openmpi-1.8.1 <br />
@@ -142,7 +143,8 @@ HDF5: hdf5-1.8.13 <br />
 Used  <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/makefiles/Make.defs.sierra">Make.defs.sierra </a> <br />
 <br />
 
-Build 2. (uses MacPorts for dependent libraries <br /> 
+Build 2. (uses MacPorts for dependent libraries) <br /> 
+<br />
 OS X High Sierra V10.13.3  <br />
 Xcode Version 9.2 <br />
 MaxPorts Version: 2.4.2 (installed in /opt/local) <br />
@@ -154,7 +156,8 @@ hdf5 @1.10.2_0+clang50+cxx+hl+mpich_devel+szip <br />
 zlib @1.2.11_0 <br />
 
 Chombo version (Revision): 23287 <br />
-usied Make.defs.OSX_Sierra_MacPorts <br />
+Used  <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/makefiles/Make.defs.OSX_HSierra_MacPorts">Make.defs.OSX_HSierra_MacPorts </a> 
+<br />
 
 COGENT version (Revision): 1378 <br />
 In hypre-2.9.0b, used doconfig-Darwin-gfortran-mpich <br />
