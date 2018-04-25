@@ -123,7 +123,7 @@ into Make.defs.local and copy it into Chombo/lib/mk directory.
 <br />
 
 To build the code on macOS: <br />
-
+<br />
 <ol>
 Some old instructions on how to build the code on Maverics
 <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/InternalDocs/MavericsBuild_clang.rtf">MavericsBuildInstructions </a> <br />
@@ -131,20 +131,19 @@ Some old instructions on how to build the code on Maverics
 <br />
 <br />
 
-More recent sucsesfull builds on Sierra (10.12.6): <br /> 
+More recent succesfull build on Sierra (10.12.6): <br /> 
 <ol>
-Build 1.  <br /> 
-<br />
 Chombo revision 23220; COGENT revision 1315 <br />
 Fortran: gcc-4.9.2/gfortran <br />
 C++: Apple LLVM version 8.1.0 (clang-802.0.41) <br />
 MPI: openmpi-1.8.1 <br />
 HDF5: hdf5-1.8.13 <br />
-Used  <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/makefiles/Make.defs.sierra">Make.defs.sierra </a> <br />
+Used  <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/makefiles/Make.defs.sierra">Make.defs.sierra </a> </ol>
+<br />
 <br />
 
-Build 2. (uses MacPorts for dependent libraries) <br /> 
-<br />
+Recent succesfull build on High Sierra (10.13.3) using MacPorts for dependent libraries: <br /> 
+<ol>
 OS X High Sierra V10.13.3  <br />
 Xcode Version 9.2 <br />
 MaxPorts Version: 2.4.2 (installed in /opt/local) <br />
@@ -161,9 +160,6 @@ Used  <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/makefiles/
 
 COGENT version (Revision): 1378 <br />
 In hypre-2.9.0b, used doconfig-Darwin-gfortran-opt <br />
-
-
-
 
 </ol>
 </ol>
