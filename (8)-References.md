@@ -46,7 +46,7 @@
 
 <li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Ghosh_17.pdf">
      Kinetic Simulation of Collisional Magnetized Plasmas with Semi-Implicit Time Integration </a>
-     D. Ghosh, M. A. Dorf, M. R. Dorr, J. Hittinger, submitted (2017)
+     D. Ghosh, M. A. Dorf, M. R. Dorr, J. Hittinger, SIAM J. Sci. Comput. (2018), doi.org/10.1007/s10915-018-0726-6, in press, https://link.springer.com/article/10.1007%2Fs10915-018-0726-6.
 
 <li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Ghosh_AIAA_17.pdf">
      Implicit-Explicit Time Integration for the Vlasov-Fokker-Planck Equations </a>
