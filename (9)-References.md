@@ -62,3 +62,7 @@
      M. Dorf and  M. Dorr, Contrib. Plasma Phys. available online (2018).
 </ol>
 
+<li>  
+     <a Simulation of edge localized mode heat pulse using drift-kinetic ions and Boltzmann electrons </a>
+    I. Joseph, M. A. Dorf and  M. R. Dorr, Nucl. Mater. Energy, submitted (2018).
+</ol>
