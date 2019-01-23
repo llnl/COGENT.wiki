@@ -63,6 +63,6 @@
 </ol>
 
 <li>  
-     <a Simulation of edge localized mode heat pulse using drift-kinetic ions and Boltzmann electrons </a>
+    Simulation of edge localized mode heat pulse using drift-kinetic ions and Boltzmann electrons, 
     I. Joseph, M. A. Dorf and  M. R. Dorr, Nucl. Mater. Energy, submitted (2018).
 </ol>
