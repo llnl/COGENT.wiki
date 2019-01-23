@@ -60,7 +60,6 @@
 <li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Dorf_CPP_18.pdf">
      Continuum kinetic modeling of cross-separatrix plasma transport in a tokamak edge including self-consistent electric fields </a>
      M. Dorf and  M. Dorr, Contrib. Plasma Phys. available online (2018).
-</ol>
 
 <li>  
     Simulation of edge localized mode heat pulse using drift-kinetic ions and Boltzmann electrons, 
