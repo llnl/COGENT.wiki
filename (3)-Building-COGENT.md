@@ -162,4 +162,35 @@ COGENT version (Revision): 1378 <br />
 In hypre-2.9.0b, used doconfig-Darwin-gfortran-opt <br />
 
 </ol>
+
+COGENT build instructions for High Sierra using: <br />
+<ol>
+OS X High Sierra V 10.13.6 <br />
+Xcode Version 10.1 <br />
+OpenMPI 4.0.0 <br />
+HDF5-1.10.4 <br />
+gfortran 8.1.0 <br />
+zlib 1.2.11, gawk 4.2.1 from MacPorts <br />
+
+Chombo revision 23518, COGENT revision 1507 <br />
+
+OpenMPI should be configured and built after gfortran installation, and should be configured with MPI-1 compatibility (`--enable-mpi1-compatibility`) <br />
+
+HDF5 should be built from gzipped download from HDF5 website, NOT from zipped version (wrong end-of-line markers).   It should be built with `--enable-fortran` and `--enable-parallel` flags. It is suggested to set a number of environment variables prior to configuring:
+Set CC, FC, F77, F90, and F9X to the paths to openmpi’s mpicc, mpifort, mpif77, mpif90, and mpifort executables, plus the following (csh/tcsh syntax):<br />
+`setenv FFLAGS "-I/usr/local/openmpi4/include"`<br />
+`setenv CFLAGS "-I/usr/local/openmpi4/include"`<br />
+`setenv LDFLAGS "-L/usr/local/openmpi4/lib -L/usr/local/lib -L/usr/lib -L/opt/local/lib"`<br />
+`setenv LIBS "-lmpi"`<br />
+`setenv CPPFLAGS "-I/usr/local/openmpi4/include -I/usr/include”`<br />
+
+The system path should include macports path /opt/local/bin and /opt/local/sbin as well as paths to the OpenMPI binaries and the gfortran binaries. 
+<br />
+
+To build COGENT: <br />
+1. in the file Make.defs.OSX_HSierra_OMPI, which can be found in Chombo/lib/mk/local, modify MCP_DIR, Z_DIR and HDF5_DIR  if needed to point to your openmpi, lib and hdf5 directories.  Copy as Make.defs.local in Chombo/lib/mk . <br />
+2. Modify COGENT/hypre-2.9.0b/doconfig-Darwin-gfortran-opt so that mpi_include points to the OpenMPI include directory and so that /usr/bin in the configure line is replaced by the path to the OpenMPI binaries. Configure by running the modified doconfig, then build/install by running deinstall. <br />
+3.  cd to COGENT/exec, then build by running `make all -j 4 MPI=TRUE OPT=TRUE DEBUG=FALSE`. <br />
+
+</ol>
 </ol>
