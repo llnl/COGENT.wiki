@@ -69,3 +69,7 @@
     Simulation of edge localized mode heat pulse using drift-kinetic ions and Boltzmann electrons </a> 
     I. Joseph, M. A. Dorf and  M. R. Dorr, Nucl. Mater. Energy 19, 330 (2019).
 </ol>
+
+<li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Dorf_CPP_19.pdf">
+     Progress with the 5D full-F continuum gyrokinetic code COGENT </a>
+     M. Dorf and  M. Dorr, Contrib. Plasma Phys. submitted (2019).
