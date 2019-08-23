@@ -61,6 +61,10 @@
      Continuum kinetic modeling of cross-separatrix plasma transport in a tokamak edge including self-consistent electric fields </a>
      M. Dorf and  M. Dorr, Contrib. Plasma Phys. 58, 434 (2018).
 
+<li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Dorf_IAEA_18.pdf">
+     Simulation of cross-separatrix edge plasma transport with the continuum gyrokinetic code COGENT </a>
+     M. Dorf, M. Dorr, D. Ghosh, J. Hittinger, M. Umansky, J. Angus, and A. Pankin, 27th IAEA Fusion Energy Conference (FEC 2018), October 22-27, Gandhinagar, India.
+
 <li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Joseph_NME_19.pdf">  
     Simulation of edge localized mode heat pulse using drift-kinetic ions and Boltzmann electrons </a> 
     I. Joseph, M. A. Dorf and  M. R. Dorr, Nucl. Mater. Energy 19, 330 (2019).
