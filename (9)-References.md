@@ -55,13 +55,13 @@
 
 <li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Lee_CPP_18.pdf">
      Verification of 5D continuum gyrokinetic code COGENT: Studies of kinetic drift wave instability </a>
-     W. Lee  M. A. Dorf  M. R. Dorr  R. H. Cohen  T. D. Rognlien  J. A. F. Hittinger  M. V. Umansky S. I. Krasheninnikov Contrib. Plasma Phys. available online (2018).
+     W. Lee  M. A. Dorf  M. R. Dorr  R. H. Cohen  T. D. Rognlien  J. A. F. Hittinger  M. V. Umansky S. I. Krasheninnikov Contrib. Plasma Phys. 58, 445 (2018).
 
 <li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Dorf_CPP_18.pdf">
      Continuum kinetic modeling of cross-separatrix plasma transport in a tokamak edge including self-consistent electric fields </a>
-     M. Dorf and  M. Dorr, Contrib. Plasma Phys. available online (2018).
+     M. Dorf and  M. Dorr, Contrib. Plasma Phys. 58, 434 (2018).
 
-<li>  
+<li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Joseph_NME_19.pdf">  
     Simulation of edge localized mode heat pulse using drift-kinetic ions and Boltzmann electrons, 
-    I. Joseph, M. A. Dorf and  M. R. Dorr, Nucl. Mater. Energy, submitted (2018).
+    I. Joseph, M. A. Dorf and  M. R. Dorr, Nucl. Mater. Energy 19, 330 (2019).
 </ol>
