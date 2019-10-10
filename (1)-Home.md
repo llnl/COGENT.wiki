@@ -20,10 +20,10 @@ The COGENT software distribution consists of source code (in C++ and Fortran) an
 <details>
   <summary>Click to expand!</summary>
 
-  <javascript>
-  function whatIsLove() {
-    console.log('Baby Don't hurt me. Don't hurt me');
-    return 'No more';
-  }
-  </javascript>
+  ...javascript
+     function whatIsLove() {
+       console.log('Baby Don't hurt me. Don't hurt me');
+       return 'No more';
+     }
+  ...
 </details>
