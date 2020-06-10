@@ -11,7 +11,7 @@ To build the code on NERSC:
 
 Note: for Bash, use 'export CC="cc"' etc.
 
-<li>Build hypre (see COGENT/hypre-2.9.0/INSTALL for details). <br />
+<li>Build hypre (see COGENT/hypre/INSTALL for details). <br />
 cd COGENT/hypre/src <br />
 make distclean (if need to clean previous build data)   <br />
 ./configure <br />
