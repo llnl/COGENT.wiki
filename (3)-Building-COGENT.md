@@ -12,13 +12,13 @@ To build the code on NERSC:
 Note: for Bash, use 'export CC="cc"' etc.
 
 <li>Build hypre (see COGENT/hypre-2.9.0/INSTALL for details). <br />
-cd COGENT/hypre-2.9.0b/src <br />
+cd COGENT/hypre/src <br />
 make distclean (if need to clean previous build data)   <br />
 ./configure <br />
 make -j32 install <br />
 
 <li>After building hypre, make sure that HYPRE_LOC variable in COGENT/exec/GNUmakefile.multidim points to the hypre installation directory. <br />
-If you run hypre configure script without the prefix flag option (as in the instructions above), you should edit manually the file COGENT/exec/GNUmakefile.multidim and set HYPRE_LOC = ../hypre-2.9.0b/src/hypre
+If you run hypre configure script without the prefix flag option (as in the instructions above), you should edit manually the file COGENT/exec/GNUmakefile.multidim and set HYPRE_LOC = ../hypre/src/hypre
 
 <li>Save the contents of the file linked here <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/makefiles/Make.defs.nersc">Make.defs.nersc </a> as Chombo/lib/mk/Make.defs.local
 
@@ -48,8 +48,8 @@ To build the code on quartz.llnl.gov:
 module swap intel gcc <br />
 module load hdf5-parallel <br />
 
-<li>Build hypre (see COGENT/hypre-2.9.0/INSTALL for details). <br />
-cd COGENT/hypre-2.9.0b/src <br />
+<li>Build hypre (see COGENT/hypre/INSTALL for details). <br />
+cd COGENT/hypre/src <br />
 make distclean (if need to clean previous build data)   <br />
 ./configure <br />
 make install <br />
@@ -57,7 +57,7 @@ OR, for parallel build (since quartz has 36 cores per node)
 make -j 36 install <br />
 
 <li>After building hypre, make sure that HYPRE_LOC variable in COGENT/exec/GNUmakefile.multidim points to the hypre installation directory. <br />
-If you run hypre configure script without the prefix flag option (as in the instructions above), you should edit manually the file COGENT/exec/GNUmakefile.multidim and set HYPRE_LOC = ../hypre-2.9.0b/src/hypre
+If you run hypre configure script without the prefix flag option (as in the instructions above), you should edit manually the file COGENT/exec/GNUmakefile.multidim and set HYPRE_LOC = ../hypre/src/hypre
 
 <li>Save the linked here file <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/makefiles/Make.defs.quartz">Make.defs.quartz </a>
 as Make.defs.local and copy it into Chombo/lib/mk directory.
