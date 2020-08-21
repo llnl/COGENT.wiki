@@ -123,6 +123,7 @@ into Make.defs.local and copy it into Chombo/lib/mk directory.
 <br />
 
 To build the code on macOS: <br />
+<ol>
 Instructions for how to build the code on Catalina with GCC
 <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/InternalDocs/CatalinaBuild_GCC.rtf">CatalinaBuildInstructions </a> <br />
 
@@ -145,7 +146,7 @@ Used  <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/makefiles/
 <br />
 <br />
 
-Recent succesfull build on High Sierra (10.13.3) using MacPorts for dependent libraries: <br /> 
+Succesfull build on High Sierra (10.13.3) using MacPorts for dependent libraries: <br /> 
 <ol>
 OS X High Sierra V10.13.3  <br />
 Xcode Version 9.2 <br />
