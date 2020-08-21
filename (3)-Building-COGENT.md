@@ -133,8 +133,8 @@ Instructions for how to build the code on Catalina with GCC
 <br />
 Old instructions on how to build the code on Maverics
 <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/InternalDocs/MavericsBuild_clang.rtf">MavericsBuildInstructions </a> <br />
-
 <br />
+
 Succesfull build on Sierra (10.12.6): <br /> 
 <ol>
 Chombo revision 23220; COGENT revision 1315 <br />
