@@ -9,6 +9,6 @@
 
 If you do the check-out for the first time, you may need to run 
 
-svn --non-interactive --trust-server-cert --username USERNAME --password PASSWORD co https://anag-repo.lbl.gov/svn/Chombo/trunk 
+svn --non-interactive --trust-server-cert --username USERNAME --password PASSWORD co https://anag-repo.lbl.gov/svn/Chombo/trunk Chombo
 
 When checking out COGENT and Chombo, make sure that they appear on the same level in your directory structure.
