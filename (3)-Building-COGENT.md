@@ -123,10 +123,6 @@ into Make.defs.local and copy it into Chombo/lib/mk directory.
 <br />
 
 To build the code on macOS: <br />
-<ol>
-Instructions for how to build the code on Catalina with GCC
-<a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/InternalDocs/CatalinaBuild_GCC.rtf">CatalinaBuildInstructions </a> <br />
-
 <br />
 <ol>
 Some old instructions on how to build the code on Maverics
