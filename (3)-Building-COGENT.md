@@ -125,13 +125,18 @@ into Make.defs.local and copy it into Chombo/lib/mk directory.
 To build the code on macOS: <br />
 <br />
 <ol>
+Instructions for how to build the code on Catalina with GCC
+<a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/InternalDocs/CatalinaBuild_GCC.rtf">CatalinaBuildInstructions </a> <br />
+
+<br />
+<ol>
 Some old instructions on how to build the code on Maverics
 <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/InternalDocs/MavericsBuild_clang.rtf">MavericsBuildInstructions </a> <br />
 
 <br />
 <br />
 
-More recent succesfull build on Sierra (10.12.6): <br /> 
+Succesfull build on Sierra (10.12.6): <br /> 
 <ol>
 Chombo revision 23220; COGENT revision 1315 <br />
 Fortran: gcc-4.9.2/gfortran <br />
