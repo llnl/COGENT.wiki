@@ -126,10 +126,12 @@ To build the code on macOS: <br />
 <br />
 <ol>
 Instructions for how to build the code on Catalina with GCC
-<a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/InternalDocs/CatalinaBuild_GCC.rtf">CatalinaBuildInstructions </a> <br />
+<a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/InternalDocs/CatalinaBuild_GCC.rtf">CatalinaBuildInstructions </a> 
+with <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/makefiles/Make.defs.OSX_HSierra_MacPorts">Make.defs.OSX_Catalina_gcc </a>
+<br />
 
 <br />
-Some old instructions on how to build the code on Maverics
+Old instructions on how to build the code on Maverics
 <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/InternalDocs/MavericsBuild_clang.rtf">MavericsBuildInstructions </a> <br />
 
 <br />
