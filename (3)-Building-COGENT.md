@@ -128,16 +128,13 @@ To build the code on macOS: <br />
 Instructions for how to build the code on Catalina with GCC
 <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/InternalDocs/CatalinaBuild_GCC.rtf">CatalinaBuildInstructions </a> 
 (used <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/makefiles/Make.defs.OSX_HSierra_MacPorts">Make.defs.OSX_Catalina_gcc </a> for Chombo Make.defs.local)
+<br />
 
 <br />
 Old instructions on how to build the code on Maverics
 <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/InternalDocs/MavericsBuild_clang.rtf">MavericsBuildInstructions </a> <br />
 
 <br />
-<br />
-
-
-
 Succesfull build on Sierra (10.12.6): <br /> 
 <ol>
 Chombo revision 23220; COGENT revision 1315 <br />
