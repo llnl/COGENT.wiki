@@ -72,4 +72,8 @@
 <li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Dorf_CPP_19.pdf">
      Progress with the 5D full-F continuum gyrokinetic code COGENT </a>
      M. Dorf and  M. Dorr, Contrib. Plasma Phys. (2020); e201900113. https://doi.org/10.1002/ctpp.201900113.
+
+<li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Dorf_PoP_21.pdf">
+     Continuum Gyrokinetic Simulations of Edge Plasmas in Single-Null Geometries </a>
+     M. Dorf and  M. Dorr, Phys. Plasmas, submitted (2021) 
 </ol>
