@@ -75,5 +75,5 @@
 
 <li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Dorf_PoP_21.pdf">
      Continuum Gyrokinetic Simulations of Edge Plasmas in Single-Null Geometries </a>
-     M. Dorf and  M. Dorr, Phys. Plasmas, submitted (2021) 
+     M. Dorf and  M. Dorr, Phys. Plasmas, 28, 032508 (2021). 
 </ol>
