@@ -69,13 +69,17 @@
     Simulation of edge localized mode heat pulse using drift-kinetic ions and Boltzmann electrons </a> 
     I. Joseph, M. A. Dorf and  M. R. Dorr, Nucl. Mater. Energy 19, 330 (2019).
 
+<li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Geyko_PoP_19.pdf">
+     Gyrokinetic simulations of m=0 mode in sheared flow Z-pinch plasmas </a>
+     V. Geyko,  M. Dorf, and J. Angus, Phys. Plasmas, 26, 062114 (2019).
+
 <li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Dorf_CPP_19.pdf">
      Progress with the 5D full-F continuum gyrokinetic code COGENT </a>
      M. Dorf and  M. Dorr, Contrib. Plasma Phys. (2020); e201900113. https://doi.org/10.1002/ctpp.201900113.
 
 <li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Geyko_PoP_21.pdf">
-     Gyrokinetic simulations of m=0 mode in sheared flow Z-pinch plasmas </a>
-     V. Geyko,  M. Dorf, and J. Angus, Phys. Plasmas, 28, 032508 (2021).
+     Gyrokinetic and extended-MHD simulations of a flow shear stabilized Z-pinch experiment </a>
+     V. Geyko, J. Angus, and M. Dorf, Phys. Plasmas, 28, 052113 (2021).
 
 <li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Dorf_PoP_21.pdf">
      Continuum Gyrokinetic Simulations of Edge Plasmas in Single-Null Geometries </a>
