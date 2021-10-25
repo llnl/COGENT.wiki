@@ -14,6 +14,10 @@
      M. A. Dorf, R. H. Cohen, J. Compton, M. Dorr, J. Compton, T. Rognlien, J. Angus, S. Krasheninnikov, 
      P. Colella, D. Martin, and P. McCorquodale, Contrib. Plasma Phys. 52, 518 (2012).
 
+<li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Angus_Thesis_12.pdf">
+     On Anomalous Plasma Transport in The Edge of Magnetic Confinement Devices </a>
+     J. Angus, PhD thesis, University of California, San Diego (2012).
+
 <li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Dorf_NF_13.pdf">
      Numerical modelling of geodesic acoustic mode relaxation in a tokamak edge </a>
      M. A. Dorf, R. H. Cohen, M. Dorr, T. Rognlien, J. Hittinger, J. Compton, P.
