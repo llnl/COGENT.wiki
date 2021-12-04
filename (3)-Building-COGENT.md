@@ -127,7 +127,7 @@ To build the code on macOS: <br />
 <ol>
 Instructions for how to build the code on Monterey with GCC
 <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/InternalDocs/MontereyBuild_GCC.rtf">MontereyBuildInstructions </a> 
-(used <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/makefiles/Make.defs.OSX_Monterey_brew">Make.defs.OSX_monterey_brew </a> for Chombo Make.defs.local)
+(used <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/makefiles/Make.defs.OSX_Monterey_Brew">Make.defs.OSX_Monterey_Brew </a> for Chombo Make.defs.local)
 <br />
 
 <br />
