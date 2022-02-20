@@ -87,5 +87,9 @@
 
 <li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Dorf_PoP_21.pdf">
      Continuum Gyrokinetic Simulations of Edge Plasmas in Single-Null Geometries </a>
-     M. Dorf and  M. Dorr, Phys. Plasmas, 28, 032508 (2021). 
+     M. Dorf and  M. Dorr, Phys. Plasmas, 28, 032508 (2021).
+ 
+<li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Dorf_PoP_21.pdf">
+     Modelling of electrostatic ion-scale turbulence in divertor tokamaks with the gyrokinetic code COGENT </a>
+     M. Dorf and  M. Dorr, Contrib. Plasma Phys. (2022); e202100162. https://doi.org/10.1002/ctpp.202100162
 </ol>
