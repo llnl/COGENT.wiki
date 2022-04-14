@@ -28,6 +28,10 @@
      M. A. Dorf, R. H. Cohen, M. Dorr, T. Rognlien, J. Hittinger, J. Compton, P.
      Colella, D. Martin, and P. McCorquodale, Phys. Plasmas 20, 012513 (2013).
 
+<li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Dorf_PoP_13b.pdf">
+     On the applicability of the standard approaches for evaluating a neoclassical radial electric field in a tokamak edge region </a>
+     M. A. Dorf, R. H. Cohen, A. N. Simakov, and I. Joseph, Phys. Plasmas 20, 082515 (2013).
+
 <li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Dorf_CPP_14.pdf">
      Progress with the COGENT Edge Kinetic Code: Implementing the Fokker-Planck Collision Operator </a>
      M. A. Dorf, R. H. Cohen, M. Dorr, J. Hittinger, and T. D. Rognlien, Contrib. Plasma Phys. 54, 517 (2014).
