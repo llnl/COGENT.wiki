@@ -21,6 +21,9 @@ make -j32 install <br />
 If you run hypre configure script without the prefix flag option (as in the instructions above), you should edit manually the file COGENT/exec/GNUmakefile.multidim and set HYPRE_LOC = ../hypre/src/hypre
 
 <li>Save the contents of the file linked here <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/makefiles/Make.defs.nersc">Make.defs.nersc </a> as Chombo/lib/mk/Make.defs.local
+In Make.defs.local, pay attention to the line
+HDF5_DIR = /opt/cray/pe/hdf5-parallel/1.10.2.0/gnu/8.2/
+NERSC team updates cray/hdf5-parallel module from time to time, thus, the version 1.10.2.0 might be outdated. Check the folder /opt/cray/pe/hdf5-parallel for the available versions and make changes if needed.
 
 <li>To build COGENT along with all necessary Chombo libraries, cd to COGENT/exec and run (j<#> for the number of cores per node, Cori Haswell-32, Cori KNL-68, Edison-24) <br />
         make -j32 MPI=TRUE OPT=TRUE DEBUG=FALSE 
