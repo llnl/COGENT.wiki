@@ -14,7 +14,7 @@ Note: for Bash, use 'export CC="cc"' etc.
 <li>Build hypre (see COGENT/hypre/INSTALL for details). <br />
 cd COGENT/hypre/src <br />
 make distclean (if need to clean previous build data)   <br />
-./configure <br />
+./configure --enable-maxdim=5 <br />
 make -j32 install <br />
 
 <li>After building hypre, make sure that HYPRE_LOC variable in COGENT/exec/GNUmakefile.multidim points to the hypre installation directory. <br />
