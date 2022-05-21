@@ -1,4 +1,4 @@
-To build the code on NERSC:
+# To build the code on NERSC:
 
 <ol>
         <li> Set the following environmental parameters (you can include those lines into your source file, e.g., .cshrc.ext) <br />
@@ -44,7 +44,7 @@ NERSC team updates cray/hdf5-parallel module from time to time, thus, the versio
  <br />
  <br />
 
-To build the code on quartz.llnl.gov:
+# To build the code on quartz.llnl.gov:
 
 <ol>
 <li> Run the following to add the necessary environmental variables <br />
@@ -55,9 +55,12 @@ module load hdf5-parallel <br />
 cd COGENT/hypre/src <br />
 make distclean (if need to clean previous build data)   <br />
 ./configure <br />
+<br />
+./configure CC=mpicc CXX=mpicxx --enable-maxdim=5
+<br />
 make install <br />
 OR, for parallel build (since quartz has 36 cores per node)
-make -j 36 install <br />
+make -j24 install <br />
 
 <li>After building hypre, make sure that HYPRE_LOC variable in COGENT/exec/GNUmakefile.multidim points to the hypre installation directory. <br />
 If you run hypre configure script without the prefix flag option (as in the instructions above), you should edit manually the file COGENT/exec/GNUmakefile.multidim and set HYPRE_LOC = ../hypre/src/hypre
@@ -88,7 +91,7 @@ as Make.defs.local and copy it into Chombo/lib/mk directory.
  <br />
  <br />
 
-To build the code on cab.llnl.gov:
+# To build the code on cab.llnl.gov:
 
 <ol>
 <li> Run the following to add the necessary environmental variables <br />
