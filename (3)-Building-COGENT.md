@@ -1,4 +1,4 @@
-# To build the code on NERSC:
+### To build the code on NERSC:
 
 <ol>
         <li> Set the following environmental parameters (you can include those lines into your source file, e.g., .cshrc.ext) <br />
