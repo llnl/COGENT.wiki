@@ -26,7 +26,7 @@ HDF5_DIR = /opt/cray/pe/hdf5-parallel/1.10.2.0/gnu/8.2/<br />
 NERSC team updates cray/hdf5-parallel module from time to time, thus, the version 1.10.2.0 might be outdated. Check the folder /opt/cray/pe/hdf5-parallel for the available versions and make changes if needed.
 
 <li>To build COGENT along with all necessary Chombo libraries, cd to COGENT/exec and run (j<#> for the number of cores per node, Cori Haswell-32, Cori KNL-68, Edison-24) <br />
-        make -j32 MPI=TRUE OPT=TRUE DEBUG=FALSE 
+        make -j24 MPI=TRUE OPT=TRUE DEBUG=FALSE 
 
 <li>To clean up COGENT build, cd COGENT/exec and run <br />
         make realclean
