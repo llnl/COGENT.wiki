@@ -44,7 +44,7 @@ NERSC team updates cray/hdf5-parallel module from time to time, thus, the versio
  <br />
  <br />
 
-# To build the code on quartz.llnl.gov:
+### To build the code on quartz.llnl.gov:
 
 <ol>
 <li> Run the following to add the necessary environmental variables <br />
@@ -54,8 +54,6 @@ module load hdf5-parallel <br />
 <li>Build hypre (see COGENT/hypre/INSTALL for details). <br />
 cd COGENT/hypre/src <br />
 make distclean (if need to clean previous build data)   <br />
-./configure <br />
-<br />
 ./configure CC=mpicc CXX=mpicxx --enable-maxdim=5
 <br />
 make install <br />
@@ -91,7 +89,7 @@ as Make.defs.local and copy it into Chombo/lib/mk directory.
  <br />
  <br />
 
-# To build the code on cab.llnl.gov:
+### To build the code on cab.llnl.gov:
 
 <ol>
 <li> Run the following to add the necessary environmental variables <br />
@@ -128,7 +126,7 @@ into Make.defs.local and copy it into Chombo/lib/mk directory.
 <br />
 <br />
 
-To build the code on macOS: <br />
+### To build the code on macOS: <br />
 <br />
 <ol>
 Instructions for how to build the code on Monterey with GCC
