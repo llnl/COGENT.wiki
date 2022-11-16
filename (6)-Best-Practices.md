@@ -4,6 +4,7 @@ Please follow the established naming conventions.
 
 * Use camelCase for functions
 * Use CamelCase for classes
+* Use \<var_name\> for local variable names 
 * Use m_\<var_name\> for variable names that are class members
 * Use a_\<var_name\> for variable names that are arguments to functions
 
