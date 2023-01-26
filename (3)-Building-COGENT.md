@@ -16,7 +16,8 @@ cd COGENT/hypre/src <br />
 make distclean (if need to clean previous build data)   <br />
 ./configure --enable-maxdim=5 <br />
 make -j24 install <br />
-Note: using more that 24 parallel threads can slow down other users who are sharing the same Node, since the total number of threads is 32. <br />
+
+Note: using more that 24 parallel threads can slow down other users who are sharing the same Node, since the total number of threads is 32.
 
 <li>After building hypre, make sure that HYPRE_LOC variable in COGENT/exec/GNUmakefile.multidim points to the hypre installation directory. <br />
 If you run hypre configure script without the prefix flag option (as in the instructions above), you should edit manually the file COGENT/exec/GNUmakefile.multidim and set HYPRE_LOC = ../hypre/src/hypre
