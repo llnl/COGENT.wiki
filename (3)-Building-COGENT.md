@@ -122,7 +122,7 @@ make -j16 install <br />
 <li>After building hypre, make sure that HYPRE_LOC variable in COGENT/exec/GNUmakefile.multidim points to the hypre installation directory. <br />
 If you run hypre configure script without the prefix flag option (as in the instructions above), you should edit manually the file COGENT/exec/GNUmakefile.multidim and set HYPRE_LOC = ../hypre/src/hypre
 
-<li>Save the linked here file <a href="https://github.com/LLNL/COGENT/blob/master/Chombo_Makefile/Make.defs.quartz.new">Make.defs.quartz.new</a>
+<li>Save the linked here file <a href="https://github.com/LLNL/COGENT/blob/master/Chombo_Makefile/Make.defs.singe">Make.defs.singe</a>
 <!-- <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/makefiles/Make.defs.quartz">Make.defs.quartz </a> -->
 as Make.defs.local and copy it into Chombo/lib/mk directory.
 
