@@ -172,7 +172,7 @@ run ./doinstall <br />
 <li>Rename <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/makefiles/Make.defs.cab">Make.defs.cab </a>
 into Make.defs.local and copy it into Chombo/lib/mk directory.
 
-<li>To build COGENT along with all necessary Chombo libraries, cd to COGENT/exec and run
+<li>To build COGENT along with all necessary Chombo libraries, cd to COGENT/exec and run <br />
         make -j16 MPI=TRUE OPT=TRUE DEBUG=FALSE
 
 <li>To clean up COGENT build, cd COGENT/exec and run
