@@ -15,9 +15,9 @@ Note: for Bash, use 'export CC="cc"' etc.
 cd COGENT/hypre/src <br />
 make distclean (if need to clean previous build data)   <br />
 ./configure --enable-maxdim=5 <br />
-make -j24 install <br />
+make -j16 install <br />
 
-Note: using more that 24 parallel threads can slow down other users who are sharing the same Node, since the total number of threads is 32.
+Note: using more that 16 parallel threads can slow down or even freeze other users who are sharing the same Node, since the total number of threads is 32.
 
 <li>After building hypre, make sure that HYPRE_LOC variable in COGENT/exec/GNUmakefile.multidim points to the hypre installation directory. <br />
 If you run hypre configure script without the prefix flag option (as in the instructions above), you should edit manually the file COGENT/exec/GNUmakefile.multidim and set HYPRE_LOC = ../hypre/src/hypre
@@ -28,13 +28,13 @@ HDF5_DIR = /opt/cray/pe/hdf5-parallel/1.10.2.0/gnu/8.2/<br />
 NERSC team updates cray/hdf5-parallel module from time to time, thus, the version 1.10.2.0 might be outdated. Check the folder /opt/cray/pe/hdf5-parallel for the available versions and make changes if needed.
 
 <li>To build COGENT along with all necessary Chombo libraries, cd to COGENT/exec and run (j<#> for the number of cores per node, Cori Haswell-32, Cori KNL-68, Edison-24) <br />
-        make -j24 MPI=TRUE OPT=TRUE DEBUG=FALSE 
+        make -j16 MPI=TRUE OPT=TRUE DEBUG=FALSE 
 
 <li>To clean up COGENT build, cd COGENT/exec and run <br />
         make realclean
 
 <li>To clean up Chombo build, cd Chombo/lib and run <br />
-        make realclean
+        make distclean
 
 <li>If everything builds successfully, you should see cogent.Linux.64.CC.ftn.OPT.MPI.ex executable program in COGENT/exec directory. 
         To run the program on 32 cores <br />
@@ -60,7 +60,7 @@ make distclean (if need to clean previous build data)   <br />
 <br />
 make install <br />
 OR, for parallel build (since quartz has 36 cores per node)
-make -j24 install <br />
+make -j16 install <br />
 
 <li>After building hypre, make sure that HYPRE_LOC variable in COGENT/exec/GNUmakefile.multidim points to the hypre installation directory. <br />
 If you run hypre configure script without the prefix flag option (as in the instructions above), you should edit manually the file COGENT/exec/GNUmakefile.multidim and set HYPRE_LOC = ../hypre/src/hypre
@@ -70,13 +70,13 @@ If you run hypre configure script without the prefix flag option (as in the inst
 as Make.defs.local and copy it into Chombo/lib/mk directory.
 
 <li>To build COGENT along with all necessary Chombo libraries, cd to COGENT/exec and run
-        make -j36 MPI=TRUE OPT=TRUE DEBUG=FALSE
+        make -j16 MPI=TRUE OPT=TRUE DEBUG=FALSE
 
 <li>To clean up COGENT build, cd COGENT/exec and run
         make realclean
 
 <li>To clean up Chombo build, cd Chombo/lib and run
-        make realclean
+        make distclean
 
 <li>If everything builds successfully, you should see cogent.Linux.64.mpicxx.gfortran.OPT.MPI.ex executable program in COGENT/exec directory.
         To run the program on 32 cores in debug queue <br />
@@ -91,6 +91,69 @@ as Make.defs.local and copy it into Chombo/lib/mk directory.
  <br />
  <br />
  <br />
+
+
+
+
+
+
+
+
+
+### To build the code on singe.llnl.gov:
+
+<ol>
+<li> Run the following to add the necessary environmental variables <br />
+module load gcc/9.1.0 <br />
+module load hdf5 <br />
+module load mpi/mpich <br />
+
+Note: other versions of gcc can be used too, however, make sure that they support mpi.
+
+<li>Build hypre (see COGENT/hypre/INSTALL for details). <br />
+cd COGENT/hypre/src <br />
+make distclean (if need to clean previous build data)   <br />
+./configure CC=mpicc CXX=mpicxx --enable-maxdim=5
+<br />
+make install <br />
+OR, for parallel build (since singe has 32 cores per node)
+make -j16 install <br />
+
+<li>After building hypre, make sure that HYPRE_LOC variable in COGENT/exec/GNUmakefile.multidim points to the hypre installation directory. <br />
+If you run hypre configure script without the prefix flag option (as in the instructions above), you should edit manually the file COGENT/exec/GNUmakefile.multidim and set HYPRE_LOC = ../hypre/src/hypre
+
+<li>Save the linked here file <a href="https://github.com/LLNL/COGENT/blob/master/Chombo_Makefile/Make.defs.quartz.new">Make.defs.quartz.new</a>
+<!-- <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/makefiles/Make.defs.quartz">Make.defs.quartz </a> -->
+as Make.defs.local and copy it into Chombo/lib/mk directory.
+
+<li>To build COGENT along with all necessary Chombo libraries, cd to COGENT/exec and run
+        make -j16 MPI=TRUE OPT=TRUE DEBUG=FALSE
+
+<li>To clean up COGENT build, cd COGENT/exec and run
+        make realclean
+
+<li>To clean up Chombo build, cd Chombo/lib and run
+        make distclean
+
+<li>If everything builds successfully, you should see cogent.Linux.64.mpicxx.gfortran.OPT.MPI.ex executable program in COGENT/exec directory.
+        To run the program on 32 cores in debug queue <br />
+        srun -n32 -ppdebug PATH_TO_COGENT/exec/cogent.Linux.64.mpicxx.gfortran.OPT.MPI.ex input_file_name <br />
+        Sample input files can be found in COGENT/sample_inputs folder.
+
+<li>To debug use totalview <br /> 
+    totalview srun -a -n16 PATH_TO_COGENT/exec/cogent.Linux.64.mpicxx.gfortran.DEBUG.MPI.ex input_file_name <br />
+</ol>
+
+
+ <br />
+ <br />
+ <br />
+
+
+
+
+
+
 
 ### To build the code on cab.llnl.gov:
 
