@@ -69,7 +69,7 @@ If you run hypre configure script without the prefix flag option (as in the inst
 <!-- <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/makefiles/Make.defs.quartz">Make.defs.quartz </a> -->
 as Make.defs.local and copy it into Chombo/lib/mk directory.
 
-<li>To build COGENT along with all necessary Chombo libraries, cd to COGENT/exec and run
+<li>To build COGENT along with all necessary Chombo libraries, cd to COGENT/exec and run <br />
         make -j16 MPI=TRUE OPT=TRUE DEBUG=FALSE
 
 <li>To clean up COGENT build, cd COGENT/exec and run
@@ -126,7 +126,7 @@ If you run hypre configure script without the prefix flag option (as in the inst
 <!-- <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/makefiles/Make.defs.quartz">Make.defs.quartz </a> -->
 as Make.defs.local and copy it into Chombo/lib/mk directory.
 
-<li>To build COGENT along with all necessary Chombo libraries, cd to COGENT/exec and run
+<li>To build COGENT along with all necessary Chombo libraries, cd to COGENT/exec and run <br />
         make -j16 MPI=TRUE OPT=TRUE DEBUG=FALSE
 
 <li>To clean up COGENT build, cd COGENT/exec and run
