@@ -99,5 +99,5 @@
 
 <li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Knyazev_CPC_23.pdf">
      Implementation and verification of a model linearized multi-species collision operator in the COGENT code </a>
-     A.R. Knyazev, M. Dorf, and S.I. Krasheninnikov, Comp. Phys Comm. 291, 108829 (2023). 
+     A.R. Knyazev, M. Dorf, and S.I. Krasheninnikov, Comput. Phys. Commun. 291, 108829 (2023). 
 </ol>
