@@ -96,4 +96,8 @@
 <li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Dorf_CPP_21.pdf">
      Modelling of electrostatic ion-scale turbulence in divertor tokamaks with the gyrokinetic code COGENT </a>
      M. Dorf and  M. Dorr, Contrib. Plasma Phys. (2022); e202100162. https://doi.org/10.1002/ctpp.202100162
+
+<li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Knyazev_CPC_23.pdf">
+     Implementation and verification of a model linearized multi-species collision operator in the COGENT code </a>
+     A.R. Knyazev, M. Dorf, and S.I. Krasheninnikov, Comp. Phys Comm. 291, 108829 (2023). 
 </ol>
