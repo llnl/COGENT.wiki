@@ -93,6 +93,11 @@
      Continuum Gyrokinetic Simulations of Edge Plasmas in Single-Null Geometries </a>
      M. Dorf and  M. Dorr, Phys. Plasmas, 28, 032508 (2021).
  
+<li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Christopher_AIAA_21.pdf">
+     On Preconditioning for the Two-Field Neutral Model </a>
+     J. Christopher, A. Davis, D. Ghosh, M. Dorf, M. Dorr, L. Ricketson, and X. Gao 
+     AIAA Paper 2022-1108, AIAA SCITECH 2022 Forum, January 3-7, 2022 San Diego, CA & Virtual. https://doi.org/10.2514/6.2022-1108
+
 <li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Dorf_CPP_21.pdf">
      Modelling of electrostatic ion-scale turbulence in divertor tokamaks with the gyrokinetic code COGENT </a>
      M. Dorf and  M. Dorr, Contrib. Plasma Phys. (2022); e202100162. https://doi.org/10.1002/ctpp.202100162
