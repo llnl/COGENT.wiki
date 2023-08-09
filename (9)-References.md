@@ -14,6 +14,10 @@
      M. A. Dorf, R. H. Cohen, J. Compton, M. Dorr, J. Compton, T. Rognlien, J. Angus, S. Krasheninnikov, 
      P. Colella, D. Martin, and P. McCorquodale, Contrib. Plasma Phys. 52, 518 (2012).
 
+<li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Cohen_CPP_12.pdf">
+     Reduced Electron Models for Edge Simulation </a>
+     R. H. Cohen, M. A. Dorf, and M. Dorr, Contrib. Plasma Phys. 52, 529 (2012).
+
 <li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Angus_Thesis_12.pdf">
      On Anomalous Plasma Transport in The Edge of Magnetic Confinement Devices </a>
      J. Angus, PhD thesis, University of California, San Diego (2012).
