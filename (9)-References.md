@@ -109,4 +109,12 @@
 <li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Knyazev_CPC_23.pdf">
      Implementation and verification of a model linearized multi-species collision operator in the COGENT code </a>
      A.R. Knyazev, M. Dorf, and S.I. Krasheninnikov, Comput. Phys. Commun. 291, 108829 (2023). 
+
+<li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Dorf_IAEA_23.pdf">
+     A hybrid gyrokinetic ion – fluid electron model for edge plasma simulations </a>
+     M. Dorf, M. Dorr, D. Ghosh, and M. Umansky, 29th IAEA Fusion Energy Conference (FEC 2023), October 16-21, London, UK.
+
+<li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Dorf_CPP_23.pdf">
+     Development of an implicit electromagnetic capability for a hybrid gyrokinetic ion - fluid electron model </a>
+     M. Dorf, M. Dorr, and D. Ghosh, Contrib. Plasma Phys. submitted (2023)
 </ol>
