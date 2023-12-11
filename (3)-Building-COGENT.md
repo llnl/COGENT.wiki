@@ -51,7 +51,7 @@ NERSC team updates cray/hdf5-parallel module from time to time, thus, the versio
 <ol>
 <li> Run the following to add the necessary environmental variables <br />
 module load gcc/12.1.1 <br />
-module load mvapich2/2.3.6 <br />
+module load mvapich2/2.3.7 <br />
 <!-- module swap intel gcc <br />
 module load hdf5-parallel <br />
 -->
