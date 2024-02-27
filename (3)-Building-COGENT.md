@@ -186,8 +186,8 @@ into Make.defs.local and copy it into Chombo/lib/mk directory.
 <br />
 <ol>
 Instructions for how to build COGENT on Sonoma macOS with GCC and OpenMPI compilers build from source (does not require sudo privileges) 
-<a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/InternalDocs/MontereyBuild_GCC.rtf">MontereyBuildInstructions </a> 
-(used <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/makefiles/Make.defs.OSX_Monterey_Brew">Make.defs.OSX_Monterey_Brew </a> for Chombo Make.defs.local)
+<a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/InternalDocs/SonomaBuild_GCC.rtf">SonomaBuildInstructions </a> 
+(used <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/makefiles/Make.defs.OSX_Sonoma_gcc">Make.defs.OSX_Sonoma_gcc </a> for Chombo Make.defs.local)
 <br />
 
 <br />
