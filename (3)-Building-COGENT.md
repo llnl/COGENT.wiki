@@ -185,7 +185,7 @@ into Make.defs.local and copy it into Chombo/lib/mk directory.
 ### To build the code on macOS: <br />
 <br />
 <ol>
-Instructions for how to build the code on Sonoma with GCC
+Instructions for how to build COGENT on Sonoma macOS with GCC and OpenMPI compilers build from source (does not require sudo privileges) 
 <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/InternalDocs/MontereyBuild_GCC.rtf">MontereyBuildInstructions </a> 
 (used <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/makefiles/Make.defs.OSX_Monterey_Brew">Make.defs.OSX_Monterey_Brew </a> for Chombo Make.defs.local)
 <br />
@@ -197,7 +197,7 @@ Instructions for how to build the code on Monterey with GCC
 <br />
 
 <br />
-Instructions for how to build the code on Catalina with GCC
+Instructions for how to build COGENT on Catalina macOS with GCC and OpenMPI compilers build from source (does not require sudo privileges)
 <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/InternalDocs/CatalinaBuild_GCC.rtf">CatalinaBuildInstructions </a> 
 (used <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/makefiles/Make.defs.OSX_Catalina_gcc">Make.defs.OSX_Catalina_gcc </a> for Chombo Make.defs.local)
 <br />
