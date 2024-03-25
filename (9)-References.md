@@ -114,7 +114,7 @@
      A hybrid gyrokinetic ion – fluid electron model for edge plasma simulations </a>
      M. Dorf, M. Dorr, D. Ghosh, and M. Umansky, 29th IAEA Fusion Energy Conference (FEC 2023), October 16-21, London, UK.
 
-<li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Dorf_CPP_23.pdf">
+<li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Dorf_CPP_24.pdf">
      Development of an implicit electromagnetic capability for a hybrid gyrokinetic ion - fluid electron model </a>
-     M. Dorf, M. Dorr, and D. Ghosh, Contrib. Plasma Phys. submitted (2023)
+     M. Dorf, M. Dorr, and D. Ghosh, Contrib. Plasma Phys. accepted (2024)
 </ol>
