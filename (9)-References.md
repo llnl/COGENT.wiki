@@ -116,5 +116,5 @@
 
 <li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Dorf_CPP_24.pdf">
      Development of an implicit electromagnetic capability for a hybrid gyrokinetic ion - fluid electron model </a>
-     M. Dorf, M. Dorr, and D. Ghosh, Contrib. Plasma Phys. accepted (2024)
+     M. Dorf, M. Dorr, and D. Ghosh, Contrib. Plasma Phys. (2024); e202300114. https://doi.org/10.1002/ctpp.202300114 
 </ol>
