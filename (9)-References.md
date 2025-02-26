@@ -117,4 +117,8 @@
 <li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Dorf_CPP_24.pdf">
      Development of an implicit electromagnetic capability for a hybrid gyrokinetic ion - fluid electron model </a>
      M. Dorf, M. Dorr, and D. Ghosh, Contrib. Plasma Phys. (2024); e202300114. https://doi.org/10.1002/ctpp.202300114 
+
+<li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Geyko_PoP_24.pdf">
+     Drift kinetic electrostatic simulations of the edge localized mode heat pulse </a>
+     V. I. Geyko, I. Joseph, M. A. Dorf, D. Ghosh, and M. R. Dorr, Phys. Plasmas, 31, 123903 (2024).
 </ol>
