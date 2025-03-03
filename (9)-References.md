@@ -1,4 +1,4 @@
-## Presentations
+## Publications
 <ol>
 
 <li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Geyko_PoP_24.pdf">
