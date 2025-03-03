@@ -145,17 +145,17 @@
        
 </ol>
 
-## Selected presentation 
+## Selected presentations 
 
 <ol>
        
 <li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Presentations/Dorf_PASC_24.pdf">
             A semi-implicit gyrokinetc ion – fluid electron hybrid model for edge plasma simulations </a>
-            M. Dorf, M. Dorr, and D. Ghosh The Platform for Advanced Scientific Computing (PASC) Conference, 2024.
+            M. Dorf, M. Dorr, and D. Ghosh PASC Conference, 2024.
 
 <li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Presentations/Dorf_IAEA_23.pdf">
             A hybrid gyrokinetic ion – fluid electron model for edge plasma simulations </a>
-            M. Dorf, M. Dorr, D. Ghosh, and M. Umansky, 29th IAEA Fusion Energy Conference, 2023.
+            M. Dorf, M. Dorr, D. Ghosh, and M. Umansky, 29th IAEA FEC, 2023.
 
 <li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Presentations/Dorf_APS_20.pdf">
           Continuum Gyrokinetic Simulations of Edge Plasmas in Single-Null Geometries </a>
