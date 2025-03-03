@@ -126,6 +126,25 @@
 
 </ol>
 
+## PhD Theses
+
+<ol>
+
+<li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Theses/Knyazev_Thesis_23.pdf">
+          Topics in kinetics of tokamak edge plasma and laser-plasma interactions </a>
+          A. Knyazev, PhD thesis, University of California, San Diego (2023).
+
+<li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Theses/Lee_Thesis_17.pdf">
+          Electromagnetic and Kinetic Effects on Blob-filamentary Plasma Structures in Magnetic
+          Confinement Devices </a>
+          W. Lee, PhD thesis, University of California, San Diego (2017).
+
+<li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Theses/Angus_Thesis_12.pdf">
+          On Anomalous Plasma Transport in The Edge of Magnetic Confinement Devices </a>
+          J. Angus, PhD thesis, University of California, San Diego (2012).
+       
+</ol>
+
 ## Selected presentation 
 
 <ol>
