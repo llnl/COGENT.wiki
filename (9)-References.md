@@ -149,9 +149,9 @@
 
 <ol>
 
-<li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Presentations/Dorf_Sherwood_24.pdf">
+<li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Presentations/Dorf_Sherwood_25.pdf">
             Implicit simulations of collisional transport in magnetized plasmas with the continuum gyrokinetic code COGENT </a>
-            M. Dorf, M. Dorr, D. Ghosh, M. Umansky, V. Geyko, J. Angus, and V. Soukhanovskii, Sherwood Fusion Theory Conference, 2024.
+            M. Dorf, M. Dorr, D. Ghosh, M. Umansky, V. Geyko, J. Angus, and V. Soukhanovskii, Sherwood Fusion Theory Conference, 2025.
        
 <li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Presentations/Dorf_PASC_24.pdf">
             A semi-implicit gyrokinetc ion – fluid electron hybrid model for edge plasma simulations </a>
