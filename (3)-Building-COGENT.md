@@ -24,8 +24,8 @@ If you run hypre configure script without the prefix flag option (as in the inst
 
 <li>Save the contents of the file linked here <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/makefiles/Make.defs.nersc">Make.defs.nersc </a> as Chombo/lib/mk/Make.defs.local
 In Make.defs.local, pay attention to the line<br />
-HDF5_DIR = /opt/cray/pe/hdf5-parallel/1.10.2.0/gnu/8.2/<br />
-NERSC team updates cray/hdf5-parallel module from time to time, thus, the version 1.10.2.0 might be outdated. Check the folder /opt/cray/pe/hdf5-parallel for the available versions and make changes if needed.
+HDF5_DIR = /opt/cray/pe/hdf5-parallel/1.14.3.1/gnu/12.3<br />
+NERSC team updates cray/hdf5-parallel module from time to time, thus, the version 1.14.3.1 might be outdated. Check the folder /opt/cray/pe/hdf5-parallel for the available versions and make changes if needed.
 
 <li>To build COGENT along with all necessary Chombo libraries, cd to COGENT/exec and run (j<#> for the number of cores per node, Cori Haswell-32, Cori KNL-68) <br />
         make -j16 MPI=TRUE OPT=TRUE DEBUG=FALSE 
