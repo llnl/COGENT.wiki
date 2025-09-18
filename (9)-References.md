@@ -1,9 +1,13 @@
 ## Publications
 <ol>
 
+<li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Dorf_PoP_25.pdf">
+          Implicit full-F simulations of neoclassical ion transport </a>
+          M. Dorf, M. Dorr, D. Ghosh, M. Umansky, and V. Soukhanovskii, Phys. Plasmas 32, 083904 (2025).
+
 <li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Geyko_PoP_24.pdf">
           Drift kinetic electrostatic simulations of the edge localized mode heat pulse </a>
-          V. I. Geyko, I. Joseph, M. A. Dorf, D. Ghosh, and M. R. Dorr, Phys. Plasmas, 31, 123903 (2024).
+          V. I. Geyko, I. Joseph, M. A. Dorf, D. Ghosh, and M. R. Dorr, Phys. Plasmas 31, 123903 (2024).
 
 <li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Dorf_CPP_24.pdf">
           Development of an implicit electromagnetic capability for a hybrid gyrokinetic ion - fluid electron model </a>
