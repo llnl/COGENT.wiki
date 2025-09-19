@@ -5,6 +5,10 @@
           Implicit full-F simulations of neoclassical ion transport </a>
           M. Dorf, M. Dorr, D. Ghosh, M. Umansky, and V. Soukhanovskii, Phys. Plasmas 32, 083904 (2025).
 
+<li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Martin_arXiv_25.pdf">
+          A COGENT case study: Supporting Applications with Chombo </a>
+          D. Martin, M. Dorr, M. Dorf, and L. Ricketson, arXiv:2508.00375 (2025).
+
 <li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Geyko_PoP_24.pdf">
           Drift kinetic electrostatic simulations of the edge localized mode heat pulse </a>
           V. I. Geyko, I. Joseph, M. A. Dorf, D. Ghosh, and M. R. Dorr, Phys. Plasmas 31, 123903 (2024).
