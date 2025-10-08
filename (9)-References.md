@@ -1,6 +1,10 @@
 ## Publications
 <ol>
 
+<li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Dorf_PoP_25b.pdf">
+          Semi-implicit continuum kinetic modeling of weakly collisional parallel transport in a magnetic mirror </a>
+          M. Dorf, M. Dorr, V. Geyko, D. Ghosh, M. Umansky, and J. Angus, Phys. Plasmas 32, 103903 (2025).
+
 <li> <a href="https://portal.nersc.gov/project/edge_mdl/cogent_files/Papers/Dorf_PoP_25.pdf">
           Implicit full-F simulations of neoclassical ion transport </a>
           M. Dorf, M. Dorr, D. Ghosh, M. Umansky, and V. Soukhanovskii, Phys. Plasmas 32, 083904 (2025).
